@@ -2,7 +2,7 @@
 
 ## What is `EoStudio`?
 
-EoStudio â€” Universal Development & Design Platform
+EoStudio — Universal Development & Design Platform
 
 ## Which branch does this wiki describe?
 

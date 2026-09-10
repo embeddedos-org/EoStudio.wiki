@@ -2,7 +2,7 @@
 
 ## Repository purpose
 
-EoStudio â€” Universal Development & Design Platform
+EoStudio — Universal Development & Design Platform
 
 ## First steps
 

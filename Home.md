@@ -1,6 +1,6 @@
 # EoStudio
 
-EoStudio â€” Universal Development & Design Platform
+EoStudio — Universal Development & Design Platform
 
 This wiki is a maintained navigation layer for [embeddedos-org/EoStudio](https://github.com/embeddedos-org/EoStudio). Source files on the `master` default branch remain authoritative for code, commands, policies, and release behavior.
 
